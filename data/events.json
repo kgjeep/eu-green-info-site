@@ -1,15 +1,5 @@
 [
   {
-    "title": "LIFE Platform Meeting on Chemicals",
-    "date": "2026-12-02",
-    "end_date": "2026-12-03",
-    "date_label": "02-03 Dec 2026",
-    "type": "Conferences and summits",
-    "venue": "Ongoing Conferences and summits LIFE Platform Meeting on Chemicals Riga, Latvia",
-    "link": "https://cinea.ec.europa.eu/news-events/events/life-platform-meeting-chemicals-2026-12-02_en",
-    "source": "CINEA homepage events"
-  },
-  {
     "title": "Sustainable Places 2026",
     "date": "2026-12-02",
     "end_date": "2026-12-04",
@@ -35,8 +25,18 @@
     "end_date": "2026-12-09",
     "date_label": "07-09 Dec 2026",
     "type": "Conferences and summits",
-    "venue": "",
+    "venue": "Online only",
     "link": "https://cinea.ec.europa.eu/news-events/events/life-solutions-just-transition-towards-climate-neutral-regions-2026-12-07_en",
+    "source": "CINEA homepage events"
+  },
+  {
+    "title": "Innovation Fund 2026 Hydrogen Auction Info Day",
+    "date": "2026-12-09",
+    "end_date": "",
+    "date_label": "09 Dec 2026",
+    "type": "Info days",
+    "venue": "Online only",
+    "link": "https://cinea.ec.europa.eu/news-events/events/innovation-fund-2026-hydrogen-auction-info-day-2026-12-09_en",
     "source": "CINEA homepage events"
   }
 ]
