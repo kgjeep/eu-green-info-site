@@ -1,15 +1,5 @@
 [
   {
-    "title": "Sustainable Places 2026",
-    "date": "2026-12-02",
-    "end_date": "2026-12-04",
-    "date_label": "02-04 Dec 2026",
-    "type": "Conferences and summits",
-    "venue": "",
-    "link": "https://cinea.ec.europa.eu/news-events/events/sustainable-places-2026-2026-12-02_en",
-    "source": "CINEA homepage events"
-  },
-  {
     "title": "LIFE at the First Zero Pollution Forum",
     "date": "2026-12-07",
     "end_date": "",
@@ -37,6 +27,16 @@
     "type": "Info days",
     "venue": "Online only",
     "link": "https://cinea.ec.europa.eu/news-events/events/innovation-fund-2026-hydrogen-auction-info-day-2026-12-09_en",
+    "source": "CINEA homepage events"
+  },
+  {
+    "title": "EUSEW 2027 Info session",
+    "date": "2026-12-09",
+    "end_date": "",
+    "date_label": "09 Dec 2026",
+    "type": "Info days",
+    "venue": "Online only",
+    "link": "https://cinea.ec.europa.eu/news-events/events/eusew-2027-info-session-2026-12-09_en",
     "source": "CINEA homepage events"
   }
 ]
