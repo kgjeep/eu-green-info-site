@@ -1,42 +1,42 @@
 [
   {
-    "title": "LIFE Solutions for Just Transition Towards Climate-Neutral Regions",
-    "date": "2026-12-07",
-    "end_date": "2026-12-09",
-    "date_label": "07-09 Dec 2026",
+    "title": "Innovation Fund 2026 SME Call Info Day",
+    "date": "2026-12-10",
+    "end_date": "",
+    "date_label": "10 Dec 2026",
+    "type": "Info days",
+    "venue": "Online only",
+    "link": "https://cinea.ec.europa.eu/news-events/events/innovation-fund-2026-sme-call-info-day-2026-12-10_en",
+    "source": "CINEA homepage events"
+  },
+  {
+    "title": "Innovation Fund 2026 Maritime and Net-Zero Technologies Calls Info Day",
+    "date": "2026-12-15",
+    "end_date": "",
+    "date_label": "15 Dec 2026",
+    "type": "Info days",
+    "venue": "Online only",
+    "link": "https://cinea.ec.europa.eu/news-events/events/innovation-fund-2026-maritime-and-net-zero-technologies-calls-info-day-2026-12-15_en",
+    "source": "CINEA homepage events"
+  },
+  {
+    "title": "#RTR2027: Road Transport Research conference 2027",
+    "date": "2027-02-23",
+    "end_date": "2027-02-24",
+    "date_label": "23-24 Feb 2027",
     "type": "Conferences and summits",
-    "venue": "Online only",
-    "link": "https://cinea.ec.europa.eu/news-events/events/life-solutions-just-transition-towards-climate-neutral-regions-2026-12-07_en",
+    "venue": "Brussels, Belgium",
+    "link": "https://cinea.ec.europa.eu/news-events/events/rtr2027-road-transport-research-conference-2027-2027-02-23_en",
     "source": "CINEA homepage events"
   },
   {
-    "title": "Innovation Fund 2026 Hydrogen Auction Info Day",
-    "date": "2026-12-09",
-    "end_date": "",
-    "date_label": "09 Dec 2026",
-    "type": "Info days",
-    "venue": "Online only",
-    "link": "https://cinea.ec.europa.eu/news-events/events/innovation-fund-2026-hydrogen-auction-info-day-2026-12-09_en",
-    "source": "CINEA homepage events"
-  },
-  {
-    "title": "EUSEW 2027 Info session",
-    "date": "2026-12-09",
-    "end_date": "",
-    "date_label": "09 Dec 2026",
-    "type": "Info days",
-    "venue": "Online only",
-    "link": "https://cinea.ec.europa.eu/news-events/events/eusew-2027-info-session-2026-12-09_en",
-    "source": "CINEA homepage events"
-  },
-  {
-    "title": "Innovation Fund 2026 Heat Auction Info Day",
-    "date": "2026-12-09",
-    "end_date": "",
-    "date_label": "09 Dec 2026",
-    "type": "Info days",
-    "venue": "Online only",
-    "link": "https://cinea.ec.europa.eu/news-events/events/innovation-fund-2026-heat-auction-info-day-2026-12-09_en",
+    "title": "European Sustainable Energy Week (EUSEW) 2027",
+    "date": "2027-06-23",
+    "end_date": "2027-06-25",
+    "date_label": "23-25 Jun 2027",
+    "type": "Conferences and summits",
+    "venue": "European Climate, Infrastructure and Environment Executive Agency GROWING EUROPE",
+    "link": "https://cinea.ec.europa.eu/news-events/events/european-sustainable-energy-week-eusew-2027-2027-06-23_en",
     "source": "CINEA homepage events"
   }
 ]
